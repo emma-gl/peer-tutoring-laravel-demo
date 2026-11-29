@@ -21,9 +21,9 @@
 1. ![Peer Tutoring Hub running in the browser in Codespaces](images/part3.png)
 
 2. 
-- Route: [`app/routes/web.php`](/workspaces/peer-tutoring-laravel-demo/app/routes/web.php) defines the application's URL patterns and maps them to controller methods
-- Controller: [`app/app/Http/Controllers/TutoringRequestController.php`](/workspaces/peer-tutoring-laravel-demo/app/app/Http/Controllers/TutoringRequestController.php) coordinates workflows. The `store()` method validates form input, creates a tutoring request, and redirects to the details page.
--*Model: [`app/app/Models/TutoringRequest.php`](/workspaces/peer-tutoring-laravel-demo/app/app/Models/TutoringRequest.php) represents a tutoring request and connects its business fields to the database through Eloquent.
-- View: [`app/resources/views/requests/index.blade.php`](/workspaces/peer-tutoring-laravel-demo/app/resources/views/requests/index.blade.php) is a Blade view that displays saved tutoring requests, their status, course, date, time, and topics.
+- Route: [`app/routes/web.php`](/app/routes/web.php) defines the application's URL patterns and maps them to controller methods
+- Controller: [`app/app/Http/Controllers/TutoringRequestController.php`](/app/app/Http/Controllers/TutoringRequestController.php) coordinates workflows. The `store()` method validates form input, creates a tutoring request, and redirects to the details page.
+-*Model: [`app/app/Models/TutoringRequest.php`](/app/app/Models/TutoringRequest.php) represents a tutoring request and connects its business fields to the database through Eloquent.
+- View: [`app/resources/views/requests/index.blade.php`](/app/resources/views/requests/index.blade.php) is a Blade view that displays saved tutoring requests, their status, course, date, time, and topics.
 
 3. Laravel made MVC as a whole way easier to understand by giving each part of the workflow an obvious place and clear naming conventions like how the routes show which URL starts an action, controllers coordinate validation and redirects, models handle database-focused data behavior, and Blade views control what the user sees. What was very confusing to me though was the concept of model binding and Eloquent casts.
